@@ -12,3 +12,11 @@ __pycache__/
 
 # Host benchmark venv (models/bench/)
 /.venv-bench/
+
+# Temporary models, weights, and video/audio work files
+/models/*.onnx
+/models/*.pt
+/work/
+*.mp4
+*.m4a
+*.f32
