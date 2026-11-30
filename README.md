@@ -1,4 +1,7 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ALWAQAD-afk/Naqi-Colab/blob/main/NaqiHalalVideoFilter_Colab.ipynb)
+| الإصدار | فتح في Google Colab | الوصف |
+| :--- | :---: | :--- |
+| **الإصدار 1 (المستقر — `main`)** | [![Open In Colab (v1)](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ALWAQAD-afk/Naqi-Colab/blob/main/NaqiHalalVideoFilter_Colab.ipynb) | النسخة الأساسية المستقرة |
+| **الإصدار 2 (المحسّن — `v2`)** | [![Open In Colab (v2)](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ALWAQAD-afk/Naqi-Colab/blob/v2/NaqiHalalVideoFilter_Colab.ipynb) | أسرع (ROI Blur + `h264_nvenc` + FP16) مع أشرطة تقدم `tqdm` ومعاينة مدمجة |
 
 # نقي (Naqi-Colab) — تشغيل فلتر «نقي» سحابيًا على Google Colab
 
